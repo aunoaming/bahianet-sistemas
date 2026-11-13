@@ -1,4 +1,4 @@
 POLÍTICA DE COPIAS DE  SEGURIDAD
 
 Frecuencia de las copias:
-Pendiente de deciidir.
+Se realizará una copia de seguridad cada 12 horas.
